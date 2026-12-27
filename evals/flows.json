@@ -1,0 +1,37 @@
+{
+  "React search": [
+    "Find React developers with 3+ years"
+  ],
+  "Comparison": [
+    "Find React developers with 3+ years",
+    "Compare top 3"
+  ],
+  "Explain equal scores": [
+    "Find React developers with 3+ years",
+    "Why did John rank higher than Jane?"
+  ],
+  "Refine": [
+    "Find React developers with 3+ years",
+    "Make TypeScript mandatory and give preference to AWS experience"
+  ],
+  "Retain skills": [
+    "Find React developers with 3+ years",
+    "Make TypeScript mandatory and give preference to AWS experience",
+    "Reduce minimum to 2 years"
+  ],
+  "Interview": [
+    "Find React developers with 3+ years",
+    "Generate interview questions for candidate 2"
+  ],
+  "No results": [
+    "Find React developers with 3+ years",
+    "Find Rust developers with 15 years"
+  ],
+  "Full screening": [
+    "Find React developers with 3+ years",
+    "Make TypeScript mandatory and give preference to AWS experience",
+    "Reduce minimum to 2 years",
+    "Deep screening",
+    "Final recommendation"
+  ]
+}

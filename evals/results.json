@@ -1,0 +1,50 @@
+[
+  {
+    "Scenario": "React search",
+    "Turns": 1,
+    "Eligible": 34,
+    "Passed": true
+  },
+  {
+    "Scenario": "Comparison",
+    "Turns": 2,
+    "Eligible": 34,
+    "Passed": true
+  },
+  {
+    "Scenario": "Explain equal scores",
+    "Turns": 2,
+    "Eligible": 34,
+    "Passed": true
+  },
+  {
+    "Scenario": "Refine",
+    "Turns": 2,
+    "Eligible": 17,
+    "Passed": true
+  },
+  {
+    "Scenario": "Retain skills",
+    "Turns": 3,
+    "Eligible": 19,
+    "Passed": true
+  },
+  {
+    "Scenario": "Interview",
+    "Turns": 2,
+    "Eligible": 34,
+    "Passed": true
+  },
+  {
+    "Scenario": "No results",
+    "Turns": 2,
+    "Eligible": 0,
+    "Passed": true
+  },
+  {
+    "Scenario": "Full screening",
+    "Turns": 5,
+    "Eligible": 19,
+    "Passed": true
+  }
+]
